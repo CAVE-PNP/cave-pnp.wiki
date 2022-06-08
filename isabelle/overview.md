@@ -37,7 +37,7 @@ Importing `Main` (a part of `HOL`) gives access to many classical mathematical d
 `Complex_Main` is an extension including the real numbers and beyond.
 In the absence of reasons against it, importing one of these is highly recommended as a baseline (see `prog-prove.pdf`).
 
-For more information and advanced concepts see [Sessions](#sessions).
+For more information and advanced concepts see [Sessions](sessions).
 
 ## Technical
 

@@ -6,7 +6,7 @@ The vast majority of entries are from the `P-versus-NP page`. Here, only the pap
 
 ### 49. Zohreh O. Akbari: A polynomial-time algorithm for the maximum clique problem
 
-_See the separate report on [paper #49](../iva_notes/notes_paper49.pdf)_
+<!-- _See the separate report on paper #49_ -->
 
 Claim: $`P = NP`$
 
@@ -16,7 +16,7 @@ Full text available through Google Scholar.
 
 ### 116. Stefan Rass: On the Existence of Weak One-Way Functions
 
-_See the separate report on [paper #116](paper-116)_
+_See the separate report on [paper #116](https://gitlab.aau.at/cave-pnp/116-stefan-rass/-/wikis/home)_
 
 Claim: $`P ≠ NP`$
 
