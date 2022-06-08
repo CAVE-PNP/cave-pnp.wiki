@@ -2,7 +2,9 @@
 
 ## Quick Reference
 
-### Proof meta-tools (find and suggest proofs)
+### Proof Meta-Tools
+
+These are not proof methods, but will assist in solving goals.
 
 - [`try`](#try-everything) - try everything (built-in & external solvers, counterexample finders)
 - [`try0`](#try0-almost-all-the-automated-tools) - try fast built-in solvers
@@ -10,13 +12,24 @@
 - `solve_direct` - check for lemmas that prove the goal directly
 - `quickcheck`, `nitpick` - counterexample finders
 
-### Generic solvers (solve (sub)goals in proofs)
+### Automated Solvers
+
+Well-integrated into Isabelle/HOL, these can be thrown at most goals
+without additional knowledge or setup.
+Note that when introducing definitions, it will be necessary to mark relevant facts for the [simplifier](#the-simplifier) and [classical reasoner](#the-classical-reasoner).
 
 - `auto` combines the methods of `simp` and `blast` (acts on all subgoals)
-- `simp` repeatedly rewrites the goal with _simplification_ rules (`simp_all` acts on all subgoals)
+- `simp` repeatedly rewrites the goal with _simplification_ rules (the _simplifier_)
+  - `simp_all` acts on all subgoals
   - `code_simp` applies `simp` with only code generation rules (see `eval`)
 - `blast` applies natural-deduction-style reasoning (the _classical reasoner_)
 - `force` is comparable to `auto` in terms of capabilities
+
+#### Specialized Solvers
+
+These are either specialized towards certain problems,
+or require significant effort in order to be usable on general goals.
+
 - `arith`, `linarith` solve linear arithmetic problems (often outperformed by `simp`)
   <!-- unknown relationship.
   they are not aliases for each other.
@@ -26,7 +39,11 @@
   <!-- unlike most other methods, these only have access to the facts provided to them directly/manually -->
 - [`auto2`](#auto2) a powerful prover and part of a proof framework in Isabelle (needs AFP import `Auto2_HOL.Auto2_Main`)
 
-### Single-step/purpose methods
+### Single-step/action methods
+
+In contrast to automated methods, these do not perform reasoning themselves,
+but are rather used to manipulate the goal state directly.
+This is often useful in order to make goals simpler for the automated methods.
 
 - `induction` applies proof-by-induction and similar case-distinctions
 - `cases` applies arbitrary case-distinctions
@@ -41,23 +58,22 @@
 - `contradition` solves any goal if `P` and `¬P` appear in the assumptions
 - `intro_locales`, `unfold_locales`, `intro_classes` apply locale/class definitions
 
-### Lesser known methods
-
-- `fast`, `best`, `slow` follow a similar approach as `blast`
-  - `fastforce`, `bestsimp`, `slowsimp` integrate the simplifier into these methods, respectively
-
 ### Improper methods
 
-These circumvent Isabelle verification through the use of _proof oracles_.
+These only perform informal verification
+and circumvent formal verification through the use of _proof oracles_,
+which dynamically introduce axioms. <!-- see `implementation.pdf` ch. 2.3.1 -->
 Results proven using improper methods should not be given the same amount of trust as regular proofs,
 but they can be useful as quick estimates or when numeric evaluation is sufficient.
+
+To check whether an oracle was involved in proving a fact (or lemma), use `thm_oracles <fact>`
 
 - `eval` calculates the result using the unverified code generator (oracle `holds_by_evaluation`)
   - can often be replaced by the slower, but proper method `code_simp`
   <!-- see also `codegen.pdf` _ch. 5: Evaluation_ -->
 - `approximation` calculates bounded inequalities (oracle `holds`)
 
-### Related commands
+### Related Statements/Commands
 
 - `..` (= `by standard`) tries to solve the goal in a single intro/elim step
 - `.` (= `by this`) solves the goal if the assumptions (applied in order) already match it
@@ -67,6 +83,11 @@ but they can be useful as quick estimates or when numeric evaluation is sufficie
 TODO
 - sos, see https://lawrencecpaulson.github.io/2022/05/04/baby-examples.html
 -->
+
+### Less Relevant Methods
+
+- `fast`, `best`, `slow` follow a similar approach as `blast`
+  - `fastforce`, `bestsimp`, `slowsimp` integrate the simplifier into these methods, respectively
 
 ## Automated Proof Finding Tools
 
