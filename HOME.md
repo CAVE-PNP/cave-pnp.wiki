@@ -15,8 +15,8 @@ help prevent small scale manipulations from being necessary.
 ## Contents
 
 - Proof Assistants
-  - [Isabelle Overview](isabelle)
-    - [Useful Settings](isabelle-useful-settings)
+  - [Isabelle Overview](isabelle/overview)
+    - [Useful Settings](isabelle/settings-tweaks)
     - [Simpl](simpl-notes)
       (imperative program verification framework for Isabelle)
   - [Coq Overview](coq)

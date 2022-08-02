@@ -8,7 +8,7 @@
 ## Getting Started
 
 The best option to start working with Isabelle seems to be reading
-[`prog-prove.pdf`](https://isabelle.in.tum.de/dist/doc/prog-prove.pdf))
+[`prog-prove.pdf`](https://isabelle.in.tum.de/dist/doc/prog-prove.pdf)
 and trying to solve as many of the exercises as possible.
 
 Even though working with Isar (the proof abstraction language of Isabelle) feels mostly declarative,
