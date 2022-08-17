@@ -12,6 +12,7 @@
   - [Tutorials](#tutorials-1)
   - [Resources](#resources-1)
 - [Other Proof Assistants](#other-proof-assistants)
+  - [General](#general)
   - [Matita](#matita)
 - [General Quotes](#general-quotes)
 - [Additional reading](#additional-reading)
@@ -273,6 +274,18 @@ The [documentation](https://coq.inria.fr/documentation) section on the Coq homep
 - (outdated) Overview of the [Coq Ecosystem](https://github.com/xgrommx/coq-ecosystem)
 
 ## Other Proof Assistants
+
+### General
+
+- Michael Kohlhase and Florian Rabe: [Experiences from Exporting Major Proof Assistant Libraries](https://doi.org/10.1007/s10817-021-09604-0)
+  - comments on the interoperability of proof assistants
+
+- Blanchette et al: [Hammering towards QED](https://people.mpi-inf.mpg.de/~jblanche/h4qed.pdf)
+  - History and techniques of "hammers",
+    strong automated tools that allow users of ITPs to make use of ATPs
+  - > Its four authors can be considered the main hammer people (Sledgehammer, MizAR, HOLyHammer, CoqHammer).
+    >
+    > \- [Jasmin Blanchette, chat archive](https://leanprover-community.github.io/archive/stream/113488-general/topic/hammers.html)
 
 ### Matita
 

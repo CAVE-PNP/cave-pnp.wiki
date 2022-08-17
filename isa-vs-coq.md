@@ -53,6 +53,7 @@
   - lack of concise documentation
     - everything in paper structure
     - searching terms in `isar-ref.pdf` is tedious and sometimes inconclusive
+      as examples are rare and in most cases very abstract
 
 The language of Coq with the solvers of Isabelle would be an ideal combination.
 
@@ -202,8 +203,6 @@ that do not make sense at first glance.
 The option to generate _Isar_ proofs has been included,
 but this does not solve the problem of readability,
 as these proofs again often contain obscure parts \[citation needed].
-Coq has no comparable tools, so finding proofs that require only a few known
-facts and techniques but a large number of steps can take a long time.
 
 Sledgehammer is however not a complete substitute for
 someone who knows what they are doing and will often fail
@@ -214,6 +213,37 @@ when confronted with seemingly simple problems.
 This however can quickly change when the right approach is chosen.
 
 ![`isa_sledge_2.png`: applying the tactic `induction` provides clear goals for sledgehammer to smash](img/isa_sledge_2.png)
+
+The Coq project [CoqHammer](https://coqhammer.github.io/) aims to provide a tool with similar capabilities,
+and is included in the Coq distribution
+([closed issue](https://github.com/coq/platform/issues/10),
+[charter](https://github.com/coq/platform/blob/main/doc/README%7E8.15%7E2022.04.md#coq-platform-2022041-with-coq-8152-full-level)).
+Similar to sledgehammer, it is designed to collect relevant facts,
+feed them to external ATPs and use their results to suggest proofs.
+
+> The hammer works best when the goal and the needed lemmas are "close to" first-order
+> logic, as some more sophisticated features of the Coq logic are not translated adequately. In
+> particular, when dependent types are heavily used in a development then the effectiveness of
+> the hammer tool is limited.
+>
+> _from [Czajka, Kaliszyk. Hammer for Coq: Automation for Dependent Type Theory (2018)](https://doi.org/10.1007/s10817-018-9458-4)_
+
+The Coq project [Tactician](https://coq-tactician.github.io/) applies machine learning
+to suggest applicable proof tactics based on patterns learned from previous proofs.
+
+> How good is Tactician?  
+> todo
+>
+> _From the overview on [coq-tactician.github.io](https://coq-tactician.github.io/)_
+
+See also:
+
+- [SMTCoq](https://smtcoq.github.io/) (seems not to do relevance filtering)
+- [Discussion on proof hammers](https://leanprover-community.github.io/archive/stream/113488-general/topic/hammers.html) on lean zulip archive
+- [What proof assistant has the best proof search?](https://www.reddit.com/r/dependent_types/comments/r44fre/what_proof_assistant_has_the_best_proof_search/)
+  on Reddit r/dependent_types
+- [What does it mean that Isabelle has better automation than Coq?](https://coq.discourse.group/t/what-does-it-mean-that-isabelle-has-better-automation-than-coq/957)
+  on Coq Discourse forum
 
 ### More
 
