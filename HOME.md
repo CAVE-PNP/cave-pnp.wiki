@@ -8,9 +8,9 @@ and both having been in development for more than 30 years,
 with an active community and steady support.
 
 As outlined in the [Comparison](isa-vs-coq), Coq is easier to use
-for small scale precise manipulation (for example, rewriting the current
+for small-scale precise manipulation (for example, rewriting the current
 proof goals) and Isabelle provides powerful automatic solvers that
-help prevent small scale manipulations from being necessary.
+help prevent small-scale manipulations from being necessary.
 
 ## Contents
 

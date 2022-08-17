@@ -58,7 +58,7 @@ Notable components:
   - written in [Standard ML](https://standardml.org)
     (SML '97, Isabelle uses the [PolyML](https://www.polyml.org/) implementation)
 - [Isabelle/HOL](https://isabelle.in.tum.de/doc/logics.pdf):
-  formalization of classical higher order logic; used as default session
+  formalization of classical higher-order logic; used as default session
 - [Isabelle/Isar](https://isabelle.in.tum.de/library/Doc/Implementation/implementation.pdf)
   abstracts proof commands in an effort to create more readable proofs
   - proof commands are reminiscent of natural language proofs,

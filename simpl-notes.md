@@ -111,7 +111,7 @@ $`Γ,Θ⊢_{/F} ⋯`$.
   - The new version seems to combine aspects of the old version and big-step semantics,
     avoiding the need for continuations.
   - Alternative version: $`Γ⊢ ⟨cs,css,s⟩ → ⟨cs',css',s⟩`$
-    - The alternative/old version is presented in the thesis,
+    - The alternative/old version is presented in the thesis
       but has been replaced by the new version in the Simpl Isabelle session.
     - Complex operations, such as `Seq c1 c2` are broken up
       into concrete instructions `[c1, c2]`, until the first one can be executed
@@ -127,8 +127,8 @@ $`Γ,Θ⊢_{/F} ⋯`$.
 
   - "if pre-condition `P` hold, then after executing command `c`,
     the post-condition `Q,A` holds"
-    - the post condition consists of two parts `Q` and `A`
-      such that the resulting state is either a `Normal` state for which `Q` holds,
+    - the post-condition consists of two parts `Q` and `A`
+      such that the resulting state is either a `Normal` state for which `Q` holds
       or an `Abrupt` state for which `A` holds  
       (`Normal t ∈ Q ∨ Abrupt t ∈ A` for result state `t`)
   - the difference between total and partial correctness is
@@ -191,7 +191,7 @@ without making Simpl code overcomplicated.
 - avoid `Spec`
   - replace by `Basic`
   - replace by a procedure call (requires implementing the function)
-- avoid unnecessary usages of `DynCom`
+- avoid unnecessary usage of `DynCom`
   - use specific (restricted) shortcuts, such as `bind`, `block` or `call` (Defs. 2.6-2.8, resp.)
 - for commands that allow arbitrary (Isabelle) definitions (`Basic`, `IF`, `WHILE`),
   restrict usage to computations that are considered to require only one unit of time
@@ -209,13 +209,13 @@ without making Simpl code overcomplicated.
       are not implemented as Simpl operations and thus not added as pending steps
   - Augmenting the reflexive transitive closure ($`Γ⊢ \_ →^* \_`$) with a counter
     could result in a viable time measure.
-- _Big-step semantics with limit on nested procedure calls_ (Def. 3.4)
+- _Big-step semantics with a limit on nested procedure calls_ (Def. 3.4)
   could be used to bound recursion depth.
   - This approach requires additional attention towards
     Simpl language features other than procedures, such as `WHILE`,
     which could be used to introduce arbitrarily long computations.
   - While this approach effectively limits recursion depth,
-    it does not discriminate different procedures,
+    it does not discriminate against different procedures,
     so any additional nested calls have to be factored into the total depth.
 
 ## Generating Simpl Code
@@ -233,12 +233,12 @@ without making Simpl code overcomplicated.
 Simpl is designed to verify code written in conventional programming languages.
 The inclusion of commands like `Spec` and the implementation
 of the commands listed in [Limitations](#limitations) seem reasonable
-from this perspective, since time complexity is not a main concern.
+from this perspective since time complexity is not the main concern.
 Any shortcuts taken in Simpl would have to be implemented
 in a programming language manually anyway.
 
 ## TODO
 
 - update this document incorporating the user guide (ch. 26 in the AFP proof outline)
-- give an overview over library structure
-  - Hoare.thy contains syntax and translations between notation
+- give an overview of library structure
+  - `Hoare.thy` contains syntax and translations between notation

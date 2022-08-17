@@ -1,6 +1,6 @@
 # Coq
 
-Seems more focused on functional aspect and proving the correctness of programs
+Seems more focused on the functional aspect and proving the correctness of programs
 (including generating certified programs from proofs of correctness for said programs).
 
 ## Contents

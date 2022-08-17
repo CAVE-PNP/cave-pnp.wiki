@@ -32,7 +32,7 @@
 
 ### Formalizations
 
-This section lists results and resources relevant or close to the topic of this project.
+This section lists results and resources relevant to or close to the topic of this project.
 
 - [AFP](https://www.isa-afp.org/) backlog
   - relevant topics include: Algorithms, Data Structures, Security, Computability, Probability, Graph theory
@@ -44,7 +44,7 @@ This section lists results and resources relevant or close to the topic of this 
   - follows the structure of _Boolos et al.: Computability and Logic. Cambridge University Press 2007._
     - use abacus machines (counter-machines, a kind of register machine) to make more complicated TM programs feasible and prove that abacus machines can be simulated on TMs
     - use recursive functions to make complicated abacus programs feasible and prove that recursive functions can be computed by abacus machines
-- GitHub repo: [The Archive of Graph Formalizations](https://github.com/wimmers/archive-of-graph-formalizations) (collection of graph related works)
+- GitHub repo: [The Archive of Graph Formalizations](https://github.com/wimmers/archive-of-graph-formalizations) (collection of graph-related works)
   - Lars Noschinski: [Graph Theory](https://www.isa-afp.org/entries/Graph_Theory.html)
     > This development provides a formalization of directed graphs, supporting (labelled) multi-edges and infinite graphs.
 - Robin Eßmann and Tobias Nipkow and Simon Robillard: [Verified Approximation Algorithms](https://www21.in.tum.de/~nipkow/pubs/ijcar20-approx.html) ([in AFP](https://www.isa-afp.org/entries/Approximation_Algorithms.html))
@@ -54,7 +54,7 @@ This section lists results and resources relevant or close to the topic of this 
   - see also [GitHub repo](https://github.com/bzhan/Imperative_HOL_Time)
 - Tobias Nipkow: [Amortized Complexity Verified](http://www21.in.tum.de/~nipkow/pubs/itp15.html) ([in AFP](https://www.isa-afp.org/entries/Amortized_Complexity.html))
   - focus on data structures
-  - uses invariant approach with an additional property for amortized _potential_
+  - uses an invariant approach with an additional property for amortized _potential_
 - Frank J. Balbach: [Some classical results in inductive inference of recursive functions](https://www.isa-afp.org/entries/Inductive_Inference.html) (in AFP)
   - contains formalization of Gödel numbers
     - specific to inductive inference, thus probably not useful for paper #116
@@ -84,7 +84,7 @@ as can be seen in the
 [list of his publications](https://www21.in.tum.de/~wenzelm/papers/)
 on his page on the website of the _Technische Universität München_.
 
-Many of the sources provided here are taken from the [Documentation page](https://isabelle.in.tum.de/documentation.html) on the isabelle homepage,
+Many of the sources provided here are taken from the [Documentation page](https://isabelle.in.tum.de/documentation.html) on the Isabelle homepage,
 and the [homepage](https://isabelle.in.tum.de/community/Main_Page#Getting_started)
 as well as the page [Course Material](https://isabelle.in.tum.de/community/Course_Material) of the community wiki.
 
@@ -92,15 +92,15 @@ as well as the page [Course Material](https://isabelle.in.tum.de/community/Cours
   - very short introduction of how to set up and work with Isabelle/jEdit
 - Thomas Genet: [A Short Isabelle/HOL Tutorial for the Functional Programmer](https://hal.inria.fr/hal-01208577)
   - very short "depth-first" look into Isabelle
-  - many concepts explained on-the-fly
+  - many concepts are explained on-the-fly
   - requires an understanding of functional programming
 - `concrete_semantics.pdf`: Tobias Nipkow and Gerwin Klein: [Concrete Semantics](http://www.concrete-semantics.org/)
   - full book as PDF available on the [homepage](http://www.concrete-semantics.org/concrete-semantics.pdf)
   - `prog-prove.pdf` is _Part I_ of this book
     - Tobias Nipkow: [Programming and Proving in Isabelle/HOL](https://isabelle.in.tum.de/doc/prog-prove.pdf).
-    - this is the top entry in the [list of documentation items](https://isabelle.in.tum.de/documentation.html) on the isabelle homepage
+    - this is the top entry in the [list of documentation items](https://isabelle.in.tum.de/documentation.html) on the Isabelle homepage
     - is updated (along with other official documentation) with every release
-    - gives a solid introduction into the basics of using Isabelle/Isar
+    - gives a solid introduction to the basics of using Isabelle/Isar
 - `tutorial.pdf`: Tobias Nipkow and Lawrence C. Paulson and Markus Wenzel: [Isabelle/Hol: A Proof Assistant for Higher-Order Logic](https://isabelle.in.tum.de/doc/tutorial.pdf). Springer 2020.
   - this is an updated version of the [book of the same name](https://permalink.obvsg.at/UKL/AC03403462)
     (published by Springer, 2002) that is available in the AAU library
@@ -108,13 +108,13 @@ as well as the page [Course Material](https://isabelle.in.tum.de/community/Cours
   - there was a lecture based on this book with materials available
     [here](https://isabelle.in.tum.de/coursematerial/PSV2009-1/)
 - `jedit.pdf`: Makarius Wenzel: [Isabelle/jEdit](https://isabelle.in.tum.de/doc/jedit.pdf). 2020.
-  - more in depth overview of the features of Isabelle/jEdit
+  - more in-depth overview of the features of Isabelle/jEdit
 - Christian Urban et al.: [The Isabelle Cookbook](https://web.cs.wpi.edu/~dd/resources_isabelle/isabelle_programming.urban.pdf)
   - Tutorial about programming on the ML level of Isabelle
     for users who are already familiar with Isabelle
 - Course: Thomas Genet: [ACF: Software Formal Analysis and Design](http://people.irisa.fr/Thomas.Genet/ACF/),
   6 lectures and 10 lab sessions, WS20
-  - full course materials publicly available (including lectures in french)
+  - full course materials are publicly available (including lectures in french)
   - > Disclaimer: this is a course on formal software design and not on proof design. Students are given a limited set of proof tactics that is enough to prove properties defined during the lab sessions. However, resulting proofs can be long and cumbersome. As a result, it is accepted that properties are not proven but only checked using Isabelle/HOL powerful counter-example finders.
 - Course: Clemens Ballarin and Gerwin Klein:
   [Introduction to the Isabelle Proof Assistant](https://isabelle.in.tum.de/coursematerial/IJCAR04/)
@@ -139,7 +139,7 @@ as well as the page [Course Material](https://isabelle.in.tum.de/community/Cours
     - Reference Manuals
       - `system.pdf` extensive manual for the `isabelle` CLI (backend)
       - `implementation.pdf`
-  - some interesting resources are hard to find, or are not linked to
+  - some interesting resources are hard to find or are not linked to
     - specific versions of the homepage (e.g. Isabelle2019) can be accessed
       by inserting `website-Isabelle20xx/` between host and path
       (see also [version history](https://isabelle.in.tum.de/download_past.html))
@@ -150,11 +150,11 @@ as well as the page [Course Material](https://isabelle.in.tum.de/community/Cours
 - [Isabelle community Wiki](https://isabelle.in.tum.de/community)
   - seems to consist of [33 pages in total](https://isabelle.in.tum.de/community/Special:AllPages) with most not being very long (2021-02-06)
   - custom `isa-*:` links are broken (2021-08-02)
-    - fix by inserting url of isabelle homepage. example:
+    - fix by inserting the URL of the Isabelle homepage. example:
       - broken: [isa-current:doc/tutorial.pdf](https://isabelle.in.tum.de/community/Isa-current:doc/tutorial.pdf)
       - fixed: <https://isabelle.in.tum.de/doc/tutorial.pdf>
 - [Sketis](https://sketis.net/) - Homepage of Makarius Wenzel,
-  also hosts most Isabelle development related resources, services and tools
+  also hosts most Isabelle development-related resources, services and tools
   - Overview: [Isabelle Development](https://isabelle-dev.sketis.net/home/menu/view/20/)
     - Blog: [Isabelle NEWS](https://isabelle-dev.sketis.net/phame/blog/view/1/)
     - Blog: [Isabelle Release](https://isabelle-dev.sketis.net/phame/blog/view/2/)
@@ -215,7 +215,7 @@ as well as the page [Course Material](https://isabelle.in.tum.de/community/Cours
       - complexity is "formulated for the call-by-value lambda calculus `L`"
         - introduced by Forster et al.: [Weak Call-by-Value Lambda Calculus as a Model of Computation in Coq](https://www.ps.uni-saarland.de/extras/L-computability/).
           Springer 2018.
-      - there is ongoing work towards replacing TMs by `L` as the main model of computation in complexity theory
+      - there is ongoing work toward replacing TMs with `L` as the main model of computation in complexity theory
         - Forster et al.: [A Mechanised Proof of the Time Invariance Thesis for the Weak Call-by-value λ-Calculus](https://www.ps.uni-saarland.de/Publications/documents/ForsterEtAl_2021_Mechanised-Time-Invariance-L.pdf).
           Draft, to be presented at [ITP 2021](http://easyconferences.eu/itp2021/).
           - L and TMs can simulate each other with poly-time overhead
@@ -223,8 +223,8 @@ as well as the page [Course Material](https://isabelle.in.tum.de/community/Cours
           - sources: [`github:uds-psl/time-invariance-thesis-for-L`](https://github.com/uds-psl/time-invariance-thesis-for-L), to be included in the Coq Library of Undecidable Problems
         - Forster et al.: [The Weak Call-By-Value λ-Calculus is Reasonable for Both Time and Space](https://www.ps.uni-saarland.de/extras/wcbv-reasonable/).
           ACM 2019.
-          - L and TMs can simulate each other with polynomial time overhead and a linear overhead in space
-            - the _size of the largest term in the computation_ is used as space-measure for `L`
+          - L and TMs can simulate each other with polynomial time-overhead and a linear overhead in space
+            - the _size of the largest term in the computation_ is used as space measure for `L``
             - terms in L may exhibit size explosion, but this can always be avoided
           - not to be mechanized until problems with space measure are resolved
           - see the explanations given in the presentation at the POPL 2020 conference
@@ -245,10 +245,10 @@ as well as the page [Course Material](https://isabelle.in.tum.de/community/Cours
     - see also the Bachelor's thesis
   - multi-tape TMs
     - universal TM simulates single tape TM
-    - compiler from multi-tape to single tape
-  - three abstraction-layers from standard TM to ~register machine/pseudo code
+    - compiler from multi-tape to single-tape
+    - three abstraction layers from standard TM to ~register machine/pseudo code
   - custom tactics for reasoning about TMs
-    - the authors state about a certain kind of statement that "using them by hand is almost impossible"
+    - the authors state (about a certain kind of statement) that "using them by hand is almost impossible"
     - the tactic (`TMSimp`) simplifies goals by "destruction of complex assumptions" (i.e. conjunctions, existentials) and "exhaustively rewriting with all available equations between tapes"
 - Lennard Gäher and Fabian Kunze: **Mechanising Complexity Theory: The Cook-Levin Theorem in Coq**
   - unpublished (2021-04-30), set to be presented at the [ITP 2021 conference](https://easyconferences.eu/itp2021/accepted-papers/)
@@ -340,7 +340,7 @@ Based on the Calculus of (Co)Inductive Constructions, like Coq.
 
 ### Unsorted Resources
 
-These are everything from blog posts to stackexchange questions that _may_ be of use at some point.
+These are everything from blog posts to StackExchange questions that _may_ be of use at some point.
 
 - <https://cs.stackexchange.com/questions/41501/relativization-results-in-class-separation>
 - <https://mathoverflow.net/questions/75890/definition-of-relativization-of-complexity-class>

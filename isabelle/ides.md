@@ -17,7 +17,7 @@ Deprecated or not supported:
 ## Isabelle/jEdit
 
 This IDE feels old and clunky if one is used to more modern,
-cutting edge solutions like JetBrains IntelliJ or Microsoft Visual Studio Code.
+cutting-edge solutions like JetBrains IntelliJ or Microsoft Visual Studio Code.
 _However_, considering all options, this seems to be the most promising one
 with the best user experience.
 Isabelle/jEdit comes ready for use, preconfigured,
@@ -128,7 +128,7 @@ background representations (like `\<Longrightarrow>`) are hidden
 by Unicode symbols in the editor buffer).
 This leads to strange behavior when trying to edit or remove such symbols.
 
-The best way to cope with this seems to be setting the defaults
+The best way to cope with this seems to be to set the defaults
 for _Prettify Symbols Mode_ as stated in the setup instructions.
-It does not seem to be possible to set these as _Isabelle specific_,
+It does not seem to be possible to set these as _Isabelle-specific_
 since the Isabelle extension manages those.

@@ -26,18 +26,18 @@
     needs to be extended to include some widely accepted standards
     - excluded middle: $`A ∨ ¬A = True`$
     - proof by contradiction
-  - theory files (`.v`) need to be compiled in order to import them
+  - theory files (`.v`) need to be compiled to import them
     - recompile necessary after Coq version update
 
 ## Isabelle Overview
 
 - internals
-  - minimalistic kernel supports only natural deduction
+  - the minimalist kernel supports only natural deduction
     (see also `talk:isa_intro`)
     - small means less room for errors in specification and implementation
-    - natural deduction axioms are the "assembly" of isabelle
+    - natural deduction axioms are the "assembly" of Isabelle
       - strategies/tactics submit calls to modify kernel state
-  - focus on forward reasoning using Isabelle/Isar
+  - focus on forward-reasoning using Isabelle/Isar
 - pro
   - **strong automation, powerful tools**
     - more compact proof scripts
@@ -60,10 +60,9 @@ The language of Coq with the solvers of Isabelle would be an ideal combination.
 
 Both proof assistants include IDEs in their default distributions
 (CoqIde and Isabelle/jEdit),
-however those are not the most modern or streamlined.
-The benefit of a preconfigured IDE is that it _just works™_
-and does not have to be fiddled around with
-in order to get it to work properly.
+however, those are not the most modern or streamlined.
+The benefit of a pre-configured IDE is that it _just works™_
+and does not have to be fiddled around with to get it to work properly.
 
 Coq provides a web interface (jsCoq) and the VSCode plugin (VSCoq)
 works fairly well (comparable with the functionality of CoqIde,
@@ -112,8 +111,8 @@ as their Isabelle counterparts and are only able to solve trivial problems.
 For arithmetic terms, the Coq tactics `ring_simplify`
 (simplify using the properties of a (semi-)ring:
 associativity, commutativity for addition, distributivity)
-and `ring` (similar, tries to solve the current goal)
-as well as their `field` counterparts can be used,
+and `ring` (similar, tries to solve the current goal),
+as well as their `field` counterparts, can be used,
 but lack extensibility and integration with more powerful tactics
 compared to Isabelle.
 _Note that over the naturals and integers,
@@ -123,12 +122,12 @@ and **`ring`** is not capable of processing division._
 A more powerful option is `lia` (linear integer arithmetic),
 a part of the `micromega` solver package that is to replace
 the older strategies `omega` and `romega`
-(see github issues [#7872](https://github.com/coq/coq/issues/7872) and [#7878](https://github.com/coq/coq/pull/7878)).
+(see GitHub issues [#7872](https://github.com/coq/coq/issues/7872) and [#7878](https://github.com/coq/coq/pull/7878)).
 
 The process of applying automatic solvers is by default not very transparent
 and can quickly become a guessing game of
 which tactic will work with which arguments,
-which in turn leads to a lack of understanding of what is actually going on.
+which in turn leads to a lack of understanding of what is going on behind the scenes.
 Isabelle has a higher risk of becoming like this,
 as the automation tools are more powerful.
 Both proof assistants have solutions for this issue:
@@ -144,7 +143,7 @@ to show the associated proof program.
 Proving anything more than bare basics requires lemmas or proofs too large to be comprehensible.
 Finding lemmas that can assist in finding the proof for a posed theorem can be tedious, though.
 For this task, the Coq command `Search` and its Isabelle counterpart `find_theorems` can be used.
-Both allow using wildcards and search for patterns in theorems.
+Both allow using wildcards and searching for patterns in theorems.
 
 ![`search_1_coq.png`: Searching a lemma for cancelling terms in integer multiplication/division in Coq](img/search_1_coq.png)
 
