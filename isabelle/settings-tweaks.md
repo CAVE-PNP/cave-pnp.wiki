@@ -57,6 +57,7 @@ Some particularly useful actions with suggested shortcuts:
     - this is the closest thing to "smart rename" available in Isabelle/jEdit
       (cf. [VSCode](https://code.visualstudio.com/docs/editor/refactoring#_rename-symbol)
       and [IntelliJ](https://www.jetbrains.com/help/idea/rename-refactorings.html#invoke-rename-refactoring))
+  - Range Comment `Ctrl+Shift+Divide`
 - Navigation
   - _Back_ `Alt+Left` <!-- (by default assigned to _Shift Indent Left_) -->
   - _Forward_ `Alt+Right` <!-- (by default assigned to _Shift Indent Right_) -->
@@ -70,6 +71,7 @@ Some particularly useful actions with suggested shortcuts:
         have no observable effect -->
 - Utility
   - Show tooltip `Ctrl+Q` <!-- (by default assigned to _Exit_) -->
+  - Toggle continuous checking `Pause`
 
 Note: when overwriting predefined shortcuts,
 Isabelle/jEdit will prompt for confirmation on next launch.
