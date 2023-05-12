@@ -27,7 +27,7 @@
 
 ### Related Topics
 
-- `relative.pdf`: Lance Fortnow: [The Role of Relativization in Complexity Theory](https://people.cs.uchicago.edu/~fortnow/papers/relative.pdf). 1994.
+- `relative.pdf`: Lance Fortnow: [The Role of Relativization in Complexity Theory](https://lance.fortnow.com/papers/files/relative.pdf). 1994.
 
 ## Isabelle/HOL
 
