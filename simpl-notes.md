@@ -20,14 +20,14 @@ ch. [2.1 Abstract Syntax](https://d-nb.info/980343011/34#section.2.1)
 The **Isabelle syntax and abbreviations** are given in
 ch. [2.4.2 Concrete Syntax for Simpl](https://d-nb.info/980343011/34#subsection.2.4.2).
 
-It is worth noting that the type of $`Γ :: {}'p ⇀ ( {}'s, {}'p, {}'f) \text{ com}`$
-in _Definition 2.4_ is a _map_-type ($`a ⇀ b`$ defined in `HOL.Map`),
-which is different from the standard _function_-type ($`a ⇒ b`$)
-in that its output is wrapped by `option` ($`a ⇀ b ≡ a ⇒ b \text{ option}`$).
-Thus the environment $`Γ`$ is a collection of defined procedures (of type `com`)
+It is worth noting that the type of $Γ :: {}'p ⇀ ( {}'s, {}'p, {}'f) \text{ com}$
+in _Definition 2.4_ is a _map_-type ($a ⇀ b$ defined in `HOL.Map`),
+which is different from the standard _function_-type ($a ⇒ b$)
+in that its output is wrapped by `option` ($a ⇀ b ≡ a ⇒ b \text{ option}$).
+Thus the environment $Γ$ is a collection of defined procedures (of type `com`)
 that can be accessed using their "names" of type `'p`.
 For undefined procedures, the environment will return `None`.
-Note that in the thesis, $`⌊x⌋`$ denotes the option `Some x`.
+Note that in the thesis, $⌊x⌋$ denotes the option `Some x`.
 
 **States** are modeled as either `statespace` or record types.
 For alternative state space representations see ch. 2.4.1.
@@ -38,7 +38,7 @@ The basic **heap** model is described in ch. 2.4.9.
 
 Simpl includes the command `Spec r` that is only defined in terms of a relation `r`.
 The idea is that it represents procedures that are specified, but not implemented.
-Since the relation can contain an arbitrary amount of entries $`(s, t)`$
+Since the relation can contain an arbitrary amount of entries $(s, t)$
 for any given state `s`, the resulting state `t` is not uniquely defined.
 
 ### Big-Step and Small-Step Semantics
@@ -66,7 +66,7 @@ as opposed to `Fault` (from failing `Guard`),
 and `Abrupt` (from `Throw` exceptions).
 
 The following definitions may be annotated with one or more of the following contexts:
-$`Γ,Θ⊢_{/F} ⋯`$.
+$Γ,Θ⊢_{/F} ⋯$.
 
 - `Γ` is the _procedure environment_,
   mapping defined procedure names to their associated _body_.
@@ -74,25 +74,25 @@ $`Γ,Θ⊢_{/F} ⋯`$.
   containing assumptions about procedures (in the style of Hoare triples),
   "that are taken as granted" in this context.
   - Can be omitted if empty.
-- `F` ($`{}_{/F}`$) is the set of _admitted faults_.
+- `F` (${}_{/F}$) is the set of _admitted faults_.
   Guards that may produce this fault are assumed (not verified) to hold.
   Ideally, `F` is empty.
   - Can be omitted if empty.
 
 #### Simpl Verification Predicates
 
-- Big-step semantics: $`Γ⊢ ⟨c,s⟩ ⇒ t`$
+- Big-step semantics: $Γ⊢ ⟨c,s⟩ ⇒ t$
 
   - "the execution of command/program `c` on initial state `s` results in new state `t`"
-  - $`Γ⊢`$ can be read as "in procedure environment $`Γ`$",
+  - $Γ⊢$ can be read as "in procedure environment $Γ$",
     but can be treated as implicit in most contexts
   - defined as `Semantic.exec` in Isabelle with notation `Γ⊢⟨c, s⟩ ⇒ t`
   - see Def. 2.4, Fig. 2.1
   - Variants:
     - with limit on nested procedure calls (Def. 3.4, Fig. 3.2, `execn`)
-      $`Γ⊢ ⟨c,s⟩ \xRightarrow{n} t`$ / `Γ⊢⟨c, s⟩ =n⇒ t`
+      $Γ⊢ ⟨c,s⟩ \xRightarrow{n} t$ / `Γ⊢⟨c, s⟩ =n⇒ t`
 
-- Guaranteed termination: $`Γ⊢c ↓ s`$
+- Guaranteed termination: $Γ⊢c ↓ s$
 
   - "the execution of command/program `c` on initial state `s` terminates
     (does not run indefinitely)"
@@ -102,7 +102,7 @@ $`Γ,Θ⊢_{/F} ⋯`$.
   - defined as `Termination.terminates` in Isabelle with notation `Γ⊢c↓s`
   - see Def. 2.5, Fig. 2.2 in the thesis
 
-- Small-step semantics: $`Γ⊢(c,s) → (c',s')`$
+- Small-step semantics: $Γ⊢(c,s) → (c',s')$
 
   - "executing one step of command/program `c` on state `s` results in
     new state `s'` and pending/next command `c'`"
@@ -110,7 +110,7 @@ $`Γ,Θ⊢_{/F} ⋯`$.
   - not included in the thesis, seems to have been developed after it was published
   - The new version seems to combine aspects of the old version and big-step semantics,
     avoiding the need for continuations.
-  - Alternative version: $`Γ⊢ ⟨cs,css,s⟩ → ⟨cs',css',s⟩`$
+  - Alternative version: $Γ⊢ ⟨cs,css,s⟩ → ⟨cs',css',s⟩$
     - The alternative/old version is presented in the thesis
       but has been replaced by the new version in the Simpl Isabelle session.
     - Complex operations, such as `Seq c1 c2` are broken up
@@ -123,7 +123,7 @@ $`Γ,Θ⊢_{/F} ⋯`$.
         and Termination (`terminatess`) that use continuation lists
     - see Def. 3.13, Fig. 3.4 in the thesis
 
-- Hoare logic (partial correctness): $`Γ,Θ⊢_{/F} P \text{ } c \text{ } Q,A`$
+- Hoare logic (partial correctness): $Γ,Θ⊢_{/F} P \text{ } c \text{ } Q,A$
 
   - "if pre-condition `P` hold, then after executing command `c`,
     the post-condition `Q,A` holds"
@@ -136,17 +136,17 @@ $`Γ,Θ⊢_{/F} ⋯`$.
   - defined as `HoarePartialDef.hoarep` in Isabelle
     - with notation `Γ,Θ⊢⇘/F⇙ P c Q,A` where `,Θ` and `⇘/F⇙` may be omitted if empty
   - see Def. 3.1, Fig. 3.1 in the thesis
-  - shown to be equivalent to (partial) validity: $`Γ⊨_{/F} P \text{ } c \text{ } Q,A`$
+  - shown to be equivalent to (partial) validity: $Γ⊨_{/F} P \text{ } c \text{ } Q,A$
     - defined in terms of big-step semantics,
       to demonstrate that (partial) Hoare logic is sound and complete for Simpl
     - defined as `HoarePartialDef.valid` in Isabelle with notation `Γ⊨⇘/F⇙ P c Q,A`
     - Variants
       - with context (Def. 3.3, `cvalid`):
-        $`Γ,Θ⊨_{/F} P \text{ } c \text{ } Q,A`$ / `Γ,Θ⊨⇘/F⇙ P c Q,A`
+        $Γ,Θ⊨_{/F} P \text{ } c \text{ } Q,A$ / `Γ,Θ⊨⇘/F⇙ P c Q,A`
       - with limited call depth (Def. 3.5, `nvalid`):
-        $`Γ\overset{n}⊨_{/F} P \text{ } c \text{ } Q,A`$ / `Γ⊨n:⇘/F⇙ P c Q,A`
+        $Γ\overset{n}⊨_{/F} P \text{ } c \text{ } Q,A$ / `Γ⊨n:⇘/F⇙ P c Q,A`
       - with both (Def. 3.6, `cnvalid`):
-        $`Γ,Θ\overset{n}⊨_{/F} P \text{ } c \text{ } Q,A`$ / `Γ,Θ⊨n:⇘/F⇙ P c Q,A`
+        $Γ,Θ\overset{n}⊨_{/F} P \text{ } c \text{ } Q,A$ / `Γ,Θ⊨n:⇘/F⇙ P c Q,A`
 
 - Hoare logic (total correctness)
   - defined as `HoareTotalDef.hoaret` in Isabelle with notation `Γ,Θ⊢⇩t⇘/F⇙ P c Q,A`
@@ -195,7 +195,7 @@ without making Simpl code overcomplicated.
   - use specific (restricted) shortcuts, such as `bind`, `block` or `call` (Defs. 2.6-2.8, resp.)
 - for commands that allow arbitrary (Isabelle) definitions (`Basic`, `IF`, `WHILE`),
   restrict usage to computations that are considered to require only one unit of time
-  - this can quickly become tricky, considering that for random access machines with unit multiplication $`P = PSPACE`$ holds
+  - this can quickly become tricky, considering that for random access machines with unit multiplication $P = PSPACE$ holds
 
 ### Possible Time Measures
 
@@ -207,7 +207,7 @@ without making Simpl code overcomplicated.
         the continuation is only processed if no main commands are left
     - Evaluation of boolean conditions (and `Spec` relations as well as guards)
       are not implemented as Simpl operations and thus not added as pending steps
-  - Augmenting the reflexive transitive closure ($`Γ⊢ \_ →^* \_`$) with a counter
+  - Augmenting the reflexive transitive closure ($Γ⊢ \_ →^* \_$) with a counter
     could result in a viable time measure.
 - _Big-step semantics with a limit on nested procedure calls_ (Def. 3.4)
   could be used to bound recursion depth.

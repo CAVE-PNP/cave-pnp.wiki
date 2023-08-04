@@ -21,8 +21,8 @@ The CIC is an instance of type theory; the base of Coq is a type checker.
 
 Using the [Curry-Howard correspondence](https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence) (_propositions as types_)
 logic can be expressed in type theory, constituting the foundation of mathematics in Coq.
-This means that proving a proposition $`P : Prop`$ is the same as providing a term $`t : P`$ (witness) of type $`P`$.
-The question of whether a proposition $`P`$ is provable is thus the same as whether the type $`P`$ is _inhabited_ (has instances/terms).
+This means that proving a proposition $P : Prop$ is the same as providing a term $t : P$ (witness) of type $P$.
+The question of whether a proposition $P$ is provable is thus the same as whether the type $P$ is _inhabited_ (has instances/terms).
 The [section on Proof Objects](https://softwarefoundations.cis.upenn.edu/lf-current/ProofObjects.html)
 in the [Logical Foundations](https://softwarefoundations.cis.upenn.edu/lf-current/index.html) book
 shows how logical operators can be defined as types.
@@ -31,8 +31,8 @@ Their actual definitions in Coq are in the library [Coq.Init.Logic](https://coq.
 
 Coq's core logic is _intuitionistic/constructive_,
 which means that to prove a proposition, an explicit witness of it must be constructed.
-For instance, a proof for $`A ∨ B`$ (a term $`t : A ∨ B`$) must be either a proof for $`A`$ ($`t : A`$) or a proof for $`B`$ ($`t : B`$).
-This means that some non-constructive arguments traditionally used in _classical logic_ (like the _excluded middle_ $`A ∨ ¬A`$) must be added as axioms.
+For instance, a proof for $A ∨ B$ (a term $t : A ∨ B$) must be either a proof for $A$ ($t : A$) or a proof for $B$ ($t : B$).
+This means that some non-constructive arguments traditionally used in _classical logic_ (like the _excluded middle_ $A ∨ ¬A$) must be added as axioms.
 For more information see the sections on the [Logic of Coq](https://github.com/coq/coq/wiki/The-Logic-of-Coq)
 and [useful Axioms](https://github.com/coq/coq/wiki/CoqAndAxioms)
 in the [Coq Wiki on GitHub](https://github.com/coq/coq/wiki).

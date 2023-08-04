@@ -41,7 +41,7 @@ This section lists results and resources relevant to or close to the topic of th
     - Andreas Lochbihler: [CryptHOL](https://www.isa-afp.org/entries/CryptHOL.html)
     - Andreas Lochbihler and S. Reza Sefidgar: [Constructive Cryptography in HOL](https://www.isa-afp.org/entries/Constructive_Cryptography.html)
 - `tm.pdf`: Jian Xu and Xingyuan Zhang and Christian Urban: [Mechanising Turing Machines and Computability Theory in Isabelle/HOL](https://nms.kcl.ac.uk/christian.urban/Publications/tm.pdf). Springer 2013. ([in AFP](https://www.isa-afp.org/entries/Universal_Turing_Machine.html))
-  - Turing machine alphabet is $`\{Bk,Oc\}`$ (for **B**lan**k** and **Oc**cupied, resp., amounts to unary encoding)
+  - Turing machine alphabet is $\{Bk,Oc\}$ (for **B**lan**k** and **Oc**cupied, resp., amounts to unary encoding)
   - follows the structure of _Boolos et al.: Computability and Logic. Cambridge University Press 2007._
     - use abacus machines (counter-machines, a kind of register machine) to make more complicated TM programs feasible and prove that abacus machines can be simulated on TMs
     - use recursive functions to make complicated abacus programs feasible and prove that recursive functions can be computed by abacus machines
@@ -50,7 +50,7 @@ This section lists results and resources relevant to or close to the topic of th
     > This development provides a formalization of directed graphs, supporting (labelled) multi-edges and infinite graphs.
 - Robin Eßmann and Tobias Nipkow and Simon Robillard: [Verified Approximation Algorithms](https://www21.in.tum.de/~nipkow/pubs/ijcar20-approx.html) ([in AFP](https://www.isa-afp.org/entries/Approximation_Algorithms.html))
   - Using Hoare logic (implemented in HOL)
-- Jeremy Avigad and Kevin Donnelly: [Formalizing $`O`$ notation in Isabelle/HOL](http://www.andrew.cmu.edu/user/avigad/Papers/bigo.pdf) (distributed as part of [`HOL-Library`](https://www.isa-afp.org/browser_info/devel/HOL/HOL-Library/BigO.html))
+- Jeremy Avigad and Kevin Donnelly: [Formalizing $O$ notation in Isabelle/HOL](http://www.andrew.cmu.edu/user/avigad/Papers/bigo.pdf) (distributed as part of [`HOL-Library`](https://www.isa-afp.org/browser_info/devel/HOL/HOL-Library/BigO.html))
 - Bohua Zhan et al.: [Verifying Asymptotic Time Complexity of Imperative Programs in Isabelle](https://arxiv.org/abs/1802.01336)
   - see also [GitHub repo](https://github.com/bzhan/Imperative_HOL_Time)
 - Tobias Nipkow: [Amortized Complexity Verified](http://www21.in.tum.de/~nipkow/pubs/itp15.html) ([in AFP](https://www.isa-afp.org/entries/Amortized_Complexity.html))
@@ -315,11 +315,11 @@ Based on the Calculus of (Co)Inductive Constructions, like Coq.
 ## General Quotes
 
 - Manuel Herold, realizing that the solution is trivial,
-  mere seconds after asking whether $`P`$ is $`NP`$:
+  mere seconds after asking whether $P$ is $NP$:
 
-  > $`P = NP`$ genau dann, wenn $`P = 0`$ oder $`N = 1`$.
+  > $P = NP$ genau dann, wenn $P = 0$ oder $N = 1$.
 
-  <!-- $`P = NP \Longleftrightarrow P = 0 ∨ N = 1`$ -->
+  <!-- $P = NP \Longleftrightarrow P = 0 ∨ N = 1$ -->
 
   \-- Manuel Herold, Personal communications (Max), 2021-01-08.
 
@@ -365,9 +365,9 @@ These are everything from blog posts to StackExchange questions that _may_ be of
 
 - [Hartmanis1985. J Hartmanis: Solvable problems with conflicting relativizations](https://scholar.google.com/scholar_lookup?title=Solvable%20problems%20with%20conflicting%20relativizations&author=J..%20Hartmanis&journal=Bulletin%20of%20the%20European%20Association%20for%20Theoretical%20Computer%20Science&volume=27&pages=40-49&publication_year=1985)
   - paper is frequently quoted in works on relativization but nowhere to be found
-  - given an oracle $`A`$ such that $`P^A = NP^A`$,
-    one could construct an oracle $`B`$ such that $`P^{A,B} ≠ NP^{A,B}`$,
-    which would mean that $`P^A = NP^A`$ does not relativize.
+  - given an oracle $A$ such that $P^A = NP^A$,
+    one could construct an oracle $B$ such that $P^{A,B} ≠ NP^{A,B}$,
+    which would mean that $P^A = NP^A$ does not relativize.
     (see [Hartmanis1985] as cited in [Allender1990](https://doi.org/10.1007/3-540-52921-7_54))
   - some believe that "\[statements that do not relativize] may fall outside the axioms of set theory"
     (see [Hartmanis1985] as quoted in `relative.pdf`)

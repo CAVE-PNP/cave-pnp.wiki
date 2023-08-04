@@ -5,7 +5,7 @@ See `system.pdf` ch. 3.
 There are two options for generating documents from Isabelle proof sources;
 either (or both) can be used to showcase results.
 
-- PDF (using $`\LaTeX`$)
+- PDF (using $\LaTeX$)
   - standard academic LaTeX style
   - customizable, offers more control over presentation
     - specify LaTeX code for definitions (may differ from in-IDE presentation)
@@ -85,7 +85,7 @@ which helps in debugging.
     Uncomment relevant package imports.
   - To find out which package is required for a given symbol,
     consult the [Detexify Symbol table](http://detexify.kirelabs.org/symbols.html)
-    or [The Comprehensive $`\LaTeX`$ Symbol List](http://tug.ctan.org/info/symbols/comprehensive/symbols-a4.pdf)
+    or [The Comprehensive $\LaTeX$ Symbol List](http://tug.ctan.org/info/symbols/comprehensive/symbols-a4.pdf)
 - `Missing $ inserted` / `Extra }, or forgotten \endgroup`
   - Possibly caused by special characters, such as `$`, `_`, or `}`,
     appearing in `text` (or `\<comment>`) environments.

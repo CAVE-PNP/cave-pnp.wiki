@@ -22,13 +22,13 @@ help prevent small-scale manipulations from being necessary.
   - [Coq Overview](coq)
   - [Comparison of Isabelle and Coq](isa-vs-coq)
 - P vs NP
-  - [Claimed Solutions of $`P`$ vs $`NP`$](papers)
-  - [Meta Results on Proofs Surrounding $`P`$ vs $`NP`$](meta-results)
+  - [Claimed Solutions of $P$ vs $NP$](papers)
+  - [Meta Results on Proofs Surrounding $P$ vs $NP$](meta-results)
 - [Sources, Resources, Literature and Further Reading](sources)
 
 ## Meta
 
 ### Math Markup in Markdown
 
-GitLab supports $`\LaTeX`$ math markdown using [$`\KaTeX`$](https://katex.org/).
-See the examples [here](https://gitlab.aau.at/help/user/markdown#math).
+GitHub supports $\LaTeX$ math markdown using MathJax.
+See the examples [here](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions).
