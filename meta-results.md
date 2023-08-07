@@ -82,6 +82,13 @@ is an example of an oracle $A$ for which $B^A ≁ B^A$ ($¬(B^A \sim C^A)$) hold
 
 #### Relevance in Complexity Theory
 
+> Intuitively, a statement relativizes if its truth is
+insensitive to broadening the definition of computer, 
+> from an ordinary Turing machine to one with
+oracle access to an arbitrary language O.
+>
+> \- _Bariş Aydinlioğlu, Eric Bach. Affine Relativization: Unifying the Algebrization and Relativization Barriers_
+
 Relativization can be used to determine if certain proof techniques
 are applicable to a problem.
 For example, since $P$ vs $NP$ does not relativize (in either direction),
@@ -145,6 +152,8 @@ formalize the notion that _"checking the correctness of a computation
 is simpler than performing the computation itself"_ by introducing
 two similar "proof checker" complexity classes with different definitions
 $PF\text -CHK(t(n))$ and $WPF\text -CHK(t(n))$.
+
+> [...] if someone provides a complete transcript of a computation, its correctness is easily checkable through examining its local properties.
 
 The _Local Checkability Theorem (LCT)_ is introduced as $NP = PF\text -CHK(log\ n)$,
 and similarly, the _weak LCT_ as $NP = WPF\text -CHK(log\ n)$.
