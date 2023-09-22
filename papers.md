@@ -1,4 +1,4 @@
-# Claimed Solutions of $P$ vs $NP$
+# Claimed Solutions of _P_ vs _NP_
 
 ## The P-versus-NP page
 
