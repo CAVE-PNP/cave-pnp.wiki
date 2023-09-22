@@ -1,4 +1,4 @@
-# Meta Results on Proofs surrounding $P$ vs $NP$
+# Meta Results on Proofs surrounding _P_ vs _NP_
 
 A lot of meta-results about $P$ vs $NP$ have been published;
 some general properties of proofs and techniques that must be fulfilled,
@@ -36,8 +36,8 @@ These concepts enable more constructions, like the polynomial hierarchy $PH$.
 It can then be shown that oracles $A$ and $B$ exist, such that
 $P^A = NP^A$ and $P^B ≠ NP^B$ hold
 (see [Baker-Gill-Solovay-1975](doi.org/10.1137/0204037)).
-In other words, $P = NP$ holds _relative to oracle $A$_,
-but fails _relative to oracle $B$_.
+In other words, $P = NP$ holds _relative to oracle_ $A$,
+but fails _relative to oracle_ $B$.
 
 A very quick introduction to relativization would be the following question
 from [David Harris](https://mathoverflow.net/questions/75890/definition-of-relativization-of-complexity-class):
@@ -78,7 +78,7 @@ if it is unaffected by the addition of an oracle.
 A _positive relativization_ of a statement $B \sim C$
 is an example of an oracle $A$ for which $B^A \sim C^A$ holds.
 A _negative relativization_ of a statement $B \sim C$
-is an example of an oracle $A$ for which $B^A ≁ B^A$ ($¬(B^A \sim C^A)$) holds.
+is an example of an oracle $A$ for which $B^A ≁ B^A$ ( $¬(B^A \sim C^A)$ ) holds.
 
 #### Relevance in Complexity Theory
 
@@ -126,7 +126,7 @@ in a process that was coined _arithmetization_
 by [Babai1991](https://doi.org/10.1007/BF01200057).
 
 [Aaronson2009](https://doi.org/10.1145/1490270.1490272) expand this idea
-to include oracle access to _field extensions $A'$ of boolean oracles $A$_
+to include oracle access to _field extensions_ $A'$ _of boolean oracles_ $A$
 (all polynomials over finite fields
 (1) that match the boolean oracle's output if the query length matches and
 (2) with degree bound by a constant)
@@ -188,10 +188,10 @@ $F_n$ is the set of _boolean functions_ with $n$ parameters ($f_n: \{0,1\}^n →
 $|F_n| = 2^{2^n}$, since every $2^n$ long string of bits can be interpreted as a truth table of a boolean function with $n$ parameters.
 A _combinatorial property_ $C_n$ is a subset of all boolean functions
 with $n$ parameters ($C_n ⊆ F_n$).
-A combinatorial property is _natural_ if there exists a sub-property $C^*_n ⊆ C_n$ that satisfies two conditions:
-$C^*_n$ is decidable in polynomial time ("constructivity")
-and its size is non-negligible (<!--$|C^*_n| / |F_n| ≥ 1 / 2^{O(n)}$ or $|C^*_n| ≥ 2^{2^n - O(n)}$, -->"largeness").
-A combinatorial property is _useful against $P/poly$_ if the circuit size
+A combinatorial property is _natural_ if there exists a sub-property $C^\ast_n ⊆ C_n$ that satisfies two conditions:
+$C^\ast_n$ is decidable in polynomial time ("constructivity")
+and its size is non-negligible (<!--$|C^\ast_n| / |F_n| ≥ 1 / 2^{O(n)}$ or $|C^\ast_n| ≥ 2^{2^n - O(n)}$, -->"largeness").
+A combinatorial property is _useful against_ $P/poly$ if the circuit size
 of any family of functions $\{f_1, ..., f_n, ...\}$ with $f_n ∈ C_n$
 is super-polynomial.
 
